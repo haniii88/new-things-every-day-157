@@ -1,4 +1,4 @@
-/* New Things Every Day — Day 157 */
+/* New Things Every Day — Da 157 */
 /* Analyzes daily goals and creates an achievement report */
 
 function dailyLog157() {
